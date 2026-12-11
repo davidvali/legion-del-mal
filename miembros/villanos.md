@@ -5,6 +5,7 @@
 3. Brainiac
 4. Harley queen
 5. L-gante klk
+6. Darkside
 
 # Notas
 xdcd
